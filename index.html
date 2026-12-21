@@ -1495,10 +1495,10 @@
 
       if (!isNaN(parsedPasses) && parsedPasses === 1) {
         passText = 'Pase personal válido para 1 persona';
-        waPassSummary = 'mi asistencia (1 cupo)';
+        waPassSummary = 'mi asistencia (1 pase)';
       } else if (!isNaN(parsedPasses) && parsedPasses > 1) {
         passText = `Pase familiar válido para ${parsedPasses} personas`;
-        waPassSummary = `nuestra asistencia (${parsedPasses} cupos)`;
+        waPassSummary = `nuestra asistencia (${parsedPasses} pases)`;
       }
 
       document.getElementById('envelope-guest').textContent = guestName;
